@@ -1,0 +1,25 @@
+header{
+    padding: 10px;
+}
+*{
+    margin:0px;
+    padding:0px;
+}
+.Menubar li{
+    list-style: none;
+    float: left;
+    margin-left: 120px;
+}
+.Menubar li a{
+    text-decoration: none;
+    color: white;
+   padding: 5px 4px;
+}
+.Menubar li a:hover{
+    background-color: yellow;
+    color: blue;
+}
+.Menubar{
+    padding: 10px;
+    margin: 7px;
+}
